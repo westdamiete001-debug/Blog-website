@@ -1,0 +1,6 @@
+{
+  "name": "Blog Platform and Admin Dashboard",
+  "description": "A highly-optimized full-stack blog website featuring visual article layout, robust media libraries, SEO metadata injection, and secure administrative controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-brand-50: #f8fafc;
+  --color-brand-100: #f1f5f9;
+  --color-brand-500: #000000;
+  --color-brand-900: #0f172a;
+}
+
+/* Custom visual utilities */
+.prose h1, .prose h2, .prose h3, .prose h4 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+/* Base list styling for content editors */
+.prose ul {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+.prose ol {
+  list-style-type: decimal;
+  padding-left: 1.5rem;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+.prose li {
+  margin-top: 0.25rem;
+  margin-bottom: 0.25rem;
+}
+
+.prose blockquote {
+  border-left-width: 4px;
+  border-left-color: var(--color-brand-500);
+  font-style: italic;
+  padding-left: 1rem;
+  margin: 1.5rem 0;
+  color: #4b5563;
+}
+
+.dark .prose blockquote {
+  color: #9ca3af;
+}
+
+/* Table styling for markdown */
+.prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+}
+
+.prose th {
+  background-color: #f3f4f6;
+  font-weight: 600;
+  padding: 0.75rem;
+  text-align: left;
+  border-bottom-width: 2px;
+  border-bottom-color: #e5e7eb;
+}
+
+.dark .prose th {
+  background-color: #18181b;
+  border-bottom-color: #27272a;
+}
+
+.prose td {
+  padding: 0.75rem;
+  border-bottom-width: 1px;
+  border-bottom-color: #e5e7eb;
+}
+
+.dark .prose td {
+  border-bottom-color: #27272a;
+}

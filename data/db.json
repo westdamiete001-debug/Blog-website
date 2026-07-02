@@ -1,0 +1,158 @@
+{
+  "settings": {
+    "siteTitle": "The Daily Chronicle",
+    "siteDescription": "A premium space for articles, tutorials, and creative insights.",
+    "contactEmail": "admin@chronicle.com",
+    "contactPhone": "+1 (555) 123-4567",
+    "logoUrl": "",
+    "faviconUrl": "",
+    "socialLinks": {
+      "twitter": "https://twitter.com",
+      "github": "https://github.com",
+      "linkedin": "https://linkedin.com",
+      "facebook": "https://facebook.com"
+    },
+    "adminPasswordHash": "e0f587279da60045e0575c583e9bf717:a464971ad1b468d583093f465942e94546863f95281a8e7043e2b11c690a11f3deee1062d6ced821559ddb54017f282dec04913e1368977b0c52ed09bb336046",
+    "sessionSecret": "267aee6adf9469b1a192edbd5473b9282cf13e1d52d5a12ec8d5685c72b00e74"
+  },
+  "posts": [
+    {
+      "id": "post-1",
+      "title": "Crafting High-Performance User Interfaces in 2026",
+      "slug": "crafting-high-performance-ui",
+      "excerpt": "Discover the ultimate tools and architectural designs that make modern websites load instantly and feel buttery smooth.",
+      "content": "## The Era of Instant Load Times\n\nModern web users demand speed. Study after study confirms that even a 100ms delay in interaction or loading can visibly hurt user retention. Today, we are going to dive into how we pair React, Vite, and styled components to construct zero-latency experiences.\n\n### 1. The Blueprint of Zero-Bundle Overhead\n\nTraditional apps load megabytes of JavaScript before rendering a single pixel. We solve this by implementing strict code-splitting boundaries. Rather than a singular bundle, we slice our pages into discrete routes and components loaded purely on demand.\n\n> \"Speed isn't just a metric; it is the fundamental core of user trust.\"\n\n### 2. Typography & Micro-Animations\n\nUsing fonts like *Inter* or *Space Grotesk* paired with optimized layouts ensures readable hierarchy. Keep tracking tight on large displays, and always ensure sufficient color contrast. Combine this with micro-animations from `motion` to make inputs and buttons feel alive.\n\n```typescript\n// Example of custom micro-animation config\nconst transition = {\n  type: 'spring',\n  stiffness: 400,\n  damping: 25\n};\n```\n\n### 3. Image Optimization\n\nNever serve raw image uploads. Ensure all media is resized, compressed, and lazy-loaded via the browser's native features. Modern formats like WebP or AVIF reduce data sizes up to 80% with zero visible quality loss.",
+      "featuredImage": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=1200",
+      "categoryId": "cat-tech",
+      "tags": [
+        "React",
+        "Performance",
+        "UX"
+      ],
+      "status": "published",
+      "createdAt": "2026-06-28T08:00:00.000Z",
+      "updatedAt": "2026-06-28T08:00:00.000Z",
+      "publishedAt": "2026-06-28T08:00:00.000Z",
+      "scheduledAt": null,
+      "views": 188,
+      "readTime": 4
+    },
+    {
+      "id": "post-2",
+      "title": "Minimalism in UI Design: The Art of Subtraction",
+      "slug": "minimalism-in-ui-design",
+      "excerpt": "Why the best user interfaces are the ones with nothing left to remove. An in-depth study of layout pacing and typography.",
+      "content": "## Less is Truly More\n\nWhen we look at world-class hardware or editorial typography, the immediate sensation is one of ease. In interface design, we achieve this through ruthless prioritization. Every line, border, and background color must justify its existence.\n\n### Designing with Negative Space\n\nWhite space is not empty space; it is active structure. It separates visual blocks, lets components breathe, and establishes a natural visual rhythm. Avoid putting a border around every card. Instead, utilize distinct margins to group elements elegantly.\n\n### Choosing Cohesive Color Palettes\n\nStick to a high-contrast light theme with rich charcoal slate headings paired with warm off-white backdrops. Avoid generic bright primary buttons. A deep-toned slate or indigo button works wonders without distracting from the content.",
+      "featuredImage": "https://images.unsplash.com/photo-1512486130939-2c4f79935e4f?w=1200",
+      "categoryId": "cat-design",
+      "tags": [
+        "Design",
+        "Minimalism",
+        "Typography"
+      ],
+      "status": "published",
+      "createdAt": "2026-06-30T14:30:00.000Z",
+      "updatedAt": "2026-06-30T14:30:00.000Z",
+      "publishedAt": "2026-06-30T14:30:00.000Z",
+      "scheduledAt": null,
+      "views": 144,
+      "readTime": 3
+    },
+    {
+      "id": "post-3",
+      "title": "Optimal Developer Productivity Habits & Tooling",
+      "slug": "productivity",
+      "excerpt": "Maximize your daily engineering output. How a clean workspace, custom shortcuts, and mono-spaced tracking save hours.",
+      "content": "## Structuring the Ideal Workflow\n\nYour tools dictate your output. If you are constantly lifting your hands from the keyboard to fiddle with a mouse, you are leaking energy. Productivity as a developer is about sustaining flow state.\n\n### Dual-Editor Setups and Commands\n\nPairing a robust code editor with custom terminal keybindings is step one. Learn standard navigation shortcuts. Minimize visual clutter—hide secondary sidebars and status logs unless they are actively needed.\n\n### The Focus Ritual\n\nBlock out uninterrupted blocks of 90 minutes. Put notifications in strict \"do not disturb\" mode, and listen to low-tempo focus tracks. You will find that three 90-minute blocks yield significantly cleaner code than a full distracted 8-hour workday.",
+      "featuredImage": "https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=1200",
+      "categoryId": "cat-productivity",
+      "tags": [
+        "Productivity",
+        "Setup",
+        "Flow"
+      ],
+      "status": "published",
+      "createdAt": "2026-07-01T09:15:00.000Z",
+      "updatedAt": "2026-07-01T09:15:00.000Z",
+      "publishedAt": "2026-07-01T09:15:00.000Z",
+      "scheduledAt": null,
+      "views": 95,
+      "readTime": 3
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat-tech",
+      "name": "Technology",
+      "slug": "technology",
+      "description": "Web development, AI, and modern framework guides."
+    },
+    {
+      "id": "cat-design",
+      "name": "Design",
+      "slug": "design",
+      "description": "UI/UX best practices, typography pairings, and clean aesthetics."
+    },
+    {
+      "id": "cat-productivity",
+      "name": "Productivity",
+      "slug": "productivity",
+      "description": "Workflows, developer setups, and efficient habits."
+    }
+  ],
+  "comments": [
+    {
+      "id": "comm-1",
+      "postId": "post-1",
+      "postTitle": "Crafting High-Performance User Interfaces in 2026",
+      "author": "Alex Rivera",
+      "email": "alex.rivera@example.com",
+      "content": "This post is brilliant! The section on negative space completely changed how I think about layout. Would love to see a follow-up on responsive bento grids.",
+      "status": "approved",
+      "createdAt": "2026-06-29T11:20:00.000Z",
+      "replies": [
+        {
+          "id": "reply-1",
+          "author": "Admin",
+          "content": "Thank you Alex! A bento grid performance layout guide is actually next on the list. Stay tuned!",
+          "createdAt": "2026-06-29T14:10:00.000Z",
+          "isAdminReply": true
+        }
+      ]
+    },
+    {
+      "id": "comm-2",
+      "postId": "post-1",
+      "postTitle": "Crafting High-Performance User Interfaces in 2026",
+      "author": "Sarah Jenkins",
+      "email": "sarah.j@example.com",
+      "content": "Is there a specific lighthouse score threshold you target before shipping to production? Love the insights!",
+      "status": "approved",
+      "createdAt": "2026-06-29T15:45:00.000Z",
+      "replies": []
+    }
+  ],
+  "media": [
+    {
+      "id": "media-3e9443df-0a79-4a9d-a0cd-e3af4c6597ec",
+      "filename": "Screenshot_20260702-072801.png",
+      "url": "/uploads/f06f9ce4-d96d-498b-8884-4ce492f4adf8.png",
+      "size": 85472,
+      "uploadedAt": "2026-07-02T09:27:05.999Z"
+    }
+  ],
+  "subscribers": [],
+  "visitors": {
+    "total": 454,
+    "daily": {
+      "2026-06-30": 180,
+      "2026-07-01": 241,
+      "2026-07-02": 33
+    },
+    "postViews": {
+      "post-1": 188,
+      "post-2": 144,
+      "post-3": 95
+    }
+  }
+}
